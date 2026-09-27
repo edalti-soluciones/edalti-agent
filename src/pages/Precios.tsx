@@ -215,7 +215,7 @@ const Precios = () => {
           <div className="mx-auto max-w-3xl rounded-2xl border border-border bg-secondary/60 p-5 text-center">
             <p className="text-sm text-body leading-relaxed">
               Nuestros planes en pesos colombianos. Las conversaciones de WhatsApp las pagas
-              directamente a Meta desde tu propia cuenta — tu número es tuyo, sin permanencia.
+              directamente a Meta desde tu propia cuenta, tu número es tuyo, sin permanencia.
             </p>
             <p className="mt-2 text-xs text-muted-foreground leading-relaxed">
               A partir de octubre, Meta cobra por conversación en WhatsApp. Las conversaciones de
