@@ -13,7 +13,7 @@ const NotFound = () => {
       <div className="text-center">
         <h1 className="mb-4 text-4xl font-bold">404</h1>
         <p className="mb-4 text-xl text-muted-foreground">Esta página no existe.</p>
-        <Link to="/inicio" className="text-primary underline hover:text-primary/90">
+        <Link to="/inicio" className="text-primary-ink underline hover:text-primary/90">
           Volver al inicio
         </Link>
       </div>

@@ -21,6 +21,8 @@
 
     --primary: 215 100% 49%;             /* #006DFC */
     --primary-foreground: 0 0% 100%;
+    /* Azul de marca un poco más oscuro para TEXTO: contraste AA (≥4.5:1) también sobre --secondary */
+    --primary-ink: 215 100% 44%;           /* #005DE0 */
     --primary-hover: 215 100% 42%;
 
     --accent: 190 100% 48%;              /* #00CBF4 */
