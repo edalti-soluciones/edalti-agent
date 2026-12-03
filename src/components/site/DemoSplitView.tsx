@@ -158,7 +158,7 @@ const DemoSplitView = () => {
             La unión entre la conversación con tu cliente y la gestión de tu negocio.
           </h2>
           <p className="mt-4 text-body">
-            Esto es exactamente lo que ven tus pacientes cuando escriben a tu WhatsApp — y lo que tú ves en tu panel.
+            Esto es exactamente lo que ven tus pacientes cuando escriben a tu WhatsApp, y lo que tú ves en tu panel.
           </p>
         </div>
 
@@ -227,8 +227,8 @@ const DemoSplitView = () => {
               </span>
               <div className="flex items-start justify-between gap-3">
                 <div>
-                  <p className="text-sm font-bold text-primary">10:00 a. m. — NUEVA CITA</p>
-                  <p className="mt-1 font-semibold text-foreground">Laura Gómez — Dermatología</p>
+                  <p className="text-sm font-bold text-primary">10:00 a. m. · NUEVA CITA</p>
+                  <p className="mt-1 font-semibold text-foreground">Laura Gómez, Dermatología</p>
                   <p className="text-xs text-muted-foreground">Dr. Sebastián Duarte · Sede El Refugio · vie. 24 jul</p>
                 </div>
                 <span className="shrink-0 rounded-full bg-primary px-2.5 py-1 text-xs font-bold text-primary-foreground">Nueva ✨</span>

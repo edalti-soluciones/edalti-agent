@@ -115,7 +115,16 @@ const sections: LegalSection[] = [
   {
     title: "11. Cookies",
     blocks: [
-      "Este sitio puede utilizar cookies técnicas necesarias para su funcionamiento. No utilizamos cookies de seguimiento publicitario de terceros.",
+      "Este sitio utiliza las siguientes categorías de cookies y tecnologías similares:",
+      {
+        list: [
+          "**Técnicas (necesarias):** permiten que el sitio funcione y recuerdan tu elección sobre cookies (se guarda en el almacenamiento local de tu navegador). No requieren consentimiento.",
+          "**Funcionales del chat de soporte (Chatwoot, servicio alojado por Edalti en chat.edalti.com):** guardan un identificador de tu conversación para que no se pierda al navegar entre páginas. Solo sirven para prestarte la atención que solicitas por el chat.",
+          "**Analíticas (Google Analytics 4, de Google LLC):** cookies como _ga y _ga_*, con una duración de hasta 2 años, que nos ayudan a entender cómo se usa el sitio (páginas visitadas, clics en botones). **Solo se instalan si las aceptas** en el aviso de cookies. Google puede tratar esta información fuera de Colombia, de acuerdo con su propia política de privacidad.",
+        ],
+      },
+      "No utilizamos cookies publicitarias ni de seguimiento con fines de publicidad.",
+      "La primera vez que visitas el sitio te mostramos un aviso para que aceptes o rechaces las cookies analíticas. Si las rechazas, el sitio funciona igual. Puedes cambiar tu elección en cualquier momento desde el enlace **Configurar cookies** del pie de página, y también puedes borrar o bloquear las cookies desde la configuración de tu navegador.",
     ],
   },
   {
@@ -136,7 +145,7 @@ const sections: LegalSection[] = [
 ];
 
 const Privacidad = () => (
-  <LegalPage title="Política de Privacidad" lastUpdated="julio de 2026" sections={sections} />
+  <LegalPage title="Política de Privacidad" lastUpdated="diciembre de 2026" sections={sections} />
 );
 
 export default Privacidad;
