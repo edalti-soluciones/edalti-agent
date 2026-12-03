@@ -79,13 +79,13 @@ const Precios = () => {
       {/* HERO */}
       <section id="hero" className="bg-hero-gradient">
         <div className="container-edalti pt-12 pb-12 lg:pt-20 lg:pb-16 text-center max-w-3xl mx-auto">
-          <span className="inline-flex items-center gap-2 bg-secondary text-primary text-xs font-semibold px-3 py-1.5 rounded-full">
+          <span className="inline-flex items-center gap-2 bg-secondary text-primary-ink text-xs font-semibold px-3 py-1.5 rounded-full">
             <Sparkles className="h-3.5 w-3.5" />
             Precios simples en pesos colombianos
           </span>
           <h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.05] tracking-tight">
             Un plan para cada{" "}
-            <span className="text-primary">tamaño de negocio</span>.
+            <span className="text-primary-ink">tamaño de negocio</span>.
           </h1>
           <p className="mt-5 text-lg text-body">
             Sin costos ocultos. Sin contratos a largo plazo. Cancela cuando quieras.
@@ -105,7 +105,7 @@ const Precios = () => {
                 className={`rounded-xl px-5 py-2.5 text-sm font-semibold transition-all ${
                   billing === option
                     ? "bg-primary text-primary-foreground shadow-md"
-                    : "text-foreground hover:text-primary"
+                    : "text-foreground hover:text-primary-ink"
                 }`}
               >
                 {option === "monthly" ? "Mensual" : "Anual"}
@@ -194,7 +194,7 @@ const Precios = () => {
                         p.highlight ? "bg-primary/20" : "bg-primary/10"
                       }`}
                     >
-                      <Check className={`h-3 w-3 ${p.highlight ? "text-accent" : "text-primary"}`} />
+                      <Check className={`h-3 w-3 ${p.highlight ? "text-accent" : "text-primary-ink"}`} />
                     </span>
                     <span className={p.highlight ? "text-background/90" : "text-body"}>{f}</span>
                   </li>
@@ -204,7 +204,7 @@ const Precios = () => {
           ))}
         </div>
         {isAnnual && (
-          <p className="container-edalti mt-6 text-center text-sm font-semibold text-primary animate-fade-in">
+          <p className="container-edalti mt-6 text-center text-sm font-semibold text-primary-ink animate-fade-in">
             Con facturación anual ahorras el {ANNUAL_DISCOUNT * 100}% de la mensualidad en
             cualquier plan.
           </p>
@@ -245,7 +245,7 @@ const Precios = () => {
                 {includedAll.map((i) => (
                   <li key={i} className="flex items-start gap-3 text-sm text-foreground">
                     <span className="mt-0.5 h-5 w-5 rounded-full bg-primary/15 flex items-center justify-center shrink-0">
-                      <Check className="h-3 w-3 text-primary" />
+                      <Check className="h-3 w-3 text-primary-ink" />
                     </span>
                     {i}
                   </li>
@@ -260,7 +260,7 @@ const Precios = () => {
       <section className="py-16 lg:py-24 bg-secondary">
         <div className="container-edalti max-w-3xl">
           <div className="text-center">
-            <span className="text-sm font-semibold text-primary uppercase tracking-wider">Preguntas sobre precios</span>
+            <span className="text-sm font-semibold text-primary-ink uppercase tracking-wider">Preguntas sobre precios</span>
             <h2 className="mt-3 text-3xl lg:text-4xl font-bold">Lo que más nos preguntan</h2>
           </div>
           <div className="mt-10 space-y-3">
@@ -272,7 +272,7 @@ const Precios = () => {
                 >
                   <span className="font-semibold text-foreground">{f.q}</span>
                   <ChevronDown
-                    className={`h-5 w-5 shrink-0 text-primary transition-transform ${
+                    className={`h-5 w-5 shrink-0 text-primary-ink transition-transform ${
                       openFaq === i ? "rotate-180" : ""
                     }`}
                   />

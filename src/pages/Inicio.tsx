@@ -191,7 +191,7 @@ const Inicio = () => {
         <div className="container-edalti pt-12 pb-20 lg:pt-20 lg:pb-32 grid grid-cols-1 md:grid-cols-2 md:gap-x-16 md:items-center">
           {/* Bloque superior: badge + titular + subtitular — siempre primero */}
           <div className="animate-fade-up md:col-start-1 md:row-start-1">
-            <span className="inline-flex items-center gap-2 bg-secondary text-primary text-xs font-semibold px-3 py-1.5 rounded-full">
+            <span className="inline-flex items-center gap-2 bg-secondary text-primary-ink text-xs font-semibold px-3 py-1.5 rounded-full">
               <Sparkles className="h-3.5 w-3.5" />
               Nuevo • IA conversacional para PyMEs
             </span>
@@ -203,7 +203,7 @@ const Inicio = () => {
                 Tu agente de IA responde, agenda y recuerda por WhatsApp, las 24 horas.
               </span>
             </h1>
-            <p className="mt-4 text-base sm:text-lg font-semibold text-primary">
+            <p className="mt-4 text-base sm:text-lg font-semibold text-primary-ink">
               Sin formularios, sin apps, sin salir de WhatsApp: tu cliente agenda en el chat que ya usa.
             </p>
           </div>
@@ -245,7 +245,7 @@ const Inicio = () => {
             <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-1.5 text-xs sm:text-sm text-muted-foreground">
               {heroTrust.map((b) => (
                 <span key={b.title} className="inline-flex items-center gap-1.5">
-                  <b.icon className="h-3.5 w-3.5 text-primary shrink-0" />
+                  <b.icon className="h-3.5 w-3.5 text-primary-ink shrink-0" />
                   {b.title}
                 </span>
               ))}
@@ -258,7 +258,7 @@ const Inicio = () => {
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-border rounded-2xl overflow-hidden border border-border">
             {stats.map((s) => (
               <div key={s.label} className="bg-background p-6 lg:p-8 text-center">
-                <div className="text-2xl lg:text-4xl font-bold text-primary">{s.value}</div>
+                <div className="text-2xl lg:text-4xl font-bold text-primary-ink">{s.value}</div>
                 <div className="mt-1 text-xs lg:text-sm text-muted-foreground">{s.label}</div>
                 {s.note && (
                   <div className="mt-1 text-[10px] lg:text-[11px] text-muted-foreground/70">{s.note}</div>
@@ -273,7 +273,7 @@ const Inicio = () => {
       <section className="py-20 lg:py-28">
         <div className="container-edalti">
           <div className="max-w-2xl mx-auto text-center">
-            <span className="text-sm font-semibold text-primary uppercase tracking-wider">El problema</span>
+            <span className="text-sm font-semibold text-primary-ink uppercase tracking-wider">El problema</span>
             <h2 className="mt-3 text-3xl lg:text-4xl font-bold leading-tight">
               ¿Cuántas citas estás perdiendo hoy?
             </h2>
@@ -288,7 +288,7 @@ const Inicio = () => {
                 className="bg-background rounded-2xl p-7 lg:p-8 border border-border shadow-card hover:border-primary/30 hover:-translate-y-0.5 transition-all"
               >
                 <div className="h-14 w-14 rounded-2xl bg-primary/10 flex items-center justify-center">
-                  <p.icon className="h-7 w-7 text-primary" />
+                  <p.icon className="h-7 w-7 text-primary-ink" />
                 </div>
                 <h3 className="mt-6 text-xl font-bold">{p.title}</h3>
                 <p className="mt-3 text-body text-sm leading-relaxed">{p.desc}</p>
@@ -304,7 +304,7 @@ const Inicio = () => {
       <section id="caracteristicas" className="py-20 lg:py-28 bg-secondary">
         <div className="container-edalti">
           <div className="max-w-2xl">
-            <span className="text-sm font-semibold text-primary uppercase tracking-wider">Características</span>
+            <span className="text-sm font-semibold text-primary-ink uppercase tracking-wider">Características</span>
             <h2 className="mt-3 text-3xl lg:text-4xl font-bold leading-tight">
               Todo lo que necesitas para vender mientras duermes.
             </h2>
@@ -319,7 +319,7 @@ const Inicio = () => {
                 className="bg-background rounded-2xl p-6 lg:p-7 shadow-card border border-border hover:border-primary/30 hover:-translate-y-0.5 transition-all"
               >
                 <div className="h-11 w-11 rounded-xl bg-primary/10 flex items-center justify-center">
-                  <f.icon className="h-5 w-5 text-primary" />
+                  <f.icon className="h-5 w-5 text-primary-ink" />
                 </div>
                 <h3 className="mt-5 text-lg font-bold">{f.title}</h3>
                 <p className="mt-2 text-sm text-body leading-relaxed">{f.desc}</p>
@@ -339,7 +339,7 @@ const Inicio = () => {
       <section className="py-20 lg:py-28">
         <div className="container-edalti">
           <div className="max-w-2xl mx-auto text-center">
-            <span className="text-sm font-semibold text-primary uppercase tracking-wider">Cómo funciona</span>
+            <span className="text-sm font-semibold text-primary-ink uppercase tracking-wider">Cómo funciona</span>
             <h2 className="mt-3 text-3xl lg:text-4xl font-bold">Listo en 3 pasos simples</h2>
             <p className="mt-4 text-body">De cero a agente funcionando en 48 horas.</p>
           </div>
@@ -347,7 +347,7 @@ const Inicio = () => {
             {steps.map((s, i) => (
               <div key={s.n} className="relative">
                 <div className="bg-background rounded-2xl p-7 border border-border h-full">
-                  <span className="text-5xl font-bold text-primary/15">{s.n}</span>
+                  <span aria-hidden="true" className="text-5xl font-bold text-primary/15">{s.n}</span>
                   <h3 className="mt-3 text-xl font-bold">{s.title}</h3>
                   <p className="mt-3 text-body text-sm leading-relaxed">{s.desc}</p>
                 </div>
@@ -364,7 +364,7 @@ const Inicio = () => {
       <section className="py-16 lg:py-20 bg-background">
         <div className="container-edalti">
           <div className="max-w-2xl mx-auto text-center">
-          <span className="text-sm font-semibold text-primary uppercase tracking-wider">Para tu industria</span>
+          <span className="text-sm font-semibold text-primary-ink uppercase tracking-wider">Para tu industria</span>
             <h2 className="mt-3 text-3xl lg:text-4xl font-bold leading-tight">Diseñado para tu tipo de negocio</h2>
             <p className="mt-4 text-body">
               Cada sector tiene sus propios dolores. Nuestro agente se configura para cada uno.
@@ -376,7 +376,7 @@ const Inicio = () => {
                 key={industry.title}
                 className="bg-background border border-border rounded-2xl p-7 shadow-card hover:border-primary transition-colors"
               >
-                <industry.icon className="h-10 w-10 text-primary" />
+                <industry.icon className="h-10 w-10 text-primary-ink" />
                 <h3 className="mt-6 text-lg font-bold">{industry.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-body">{industry.desc}</p>
               </article>
@@ -433,7 +433,7 @@ const Inicio = () => {
       <section id="faq" className="py-20 lg:py-28 bg-secondary">
         <div className="container-edalti max-w-3xl">
           <div className="text-center">
-            <span className="text-sm font-semibold text-primary uppercase tracking-wider">Preguntas frecuentes</span>
+            <span className="text-sm font-semibold text-primary-ink uppercase tracking-wider">Preguntas frecuentes</span>
             <h2 className="mt-3 text-3xl lg:text-4xl font-bold">Resolvemos tus dudas</h2>
           </div>
           <div className="mt-10 space-y-3">
@@ -448,7 +448,7 @@ const Inicio = () => {
                 >
                   <span className="font-semibold text-foreground">{f.q}</span>
                   <ChevronDown
-                    className={`h-5 w-5 shrink-0 text-primary transition-transform ${
+                    className={`h-5 w-5 shrink-0 text-primary-ink transition-transform ${
                       openFaq === i ? "rotate-180" : ""
                     }`}
                   />
@@ -461,7 +461,7 @@ const Inicio = () => {
                         {" "}
                         <Link
                           to={f.href}
-                          className="font-medium text-primary underline underline-offset-2 hover:text-primary-hover"
+                          className="font-medium text-primary-ink underline underline-offset-2 hover:text-primary-hover"
                         >
                           {f.linkLabel}
                         </Link>
@@ -512,7 +512,7 @@ const Inicio = () => {
                   target="_blank"
                   rel="noreferrer"
                   onClick={() => trackEvent("calcom_click", { location: "final" })}
-                  className="inline-flex items-center justify-center gap-2 bg-background text-primary hover:bg-secondary font-semibold px-7 py-4 rounded-xl shadow-lg transition-all"
+                  className="inline-flex items-center justify-center gap-2 bg-background text-primary-ink hover:bg-secondary font-semibold px-7 py-4 rounded-xl shadow-lg transition-all"
                 >
                   <MessageCircle className="h-5 w-5" />
                   Agendar demo gratis

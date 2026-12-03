@@ -113,7 +113,7 @@ const sections: LegalSection[] = [
         datos por cuenta del usuario y conforme a sus instrucciones. El usuario es responsable de obtener la
         autorización previa, expresa e informada de los titulares, en especial cuando se trate de datos sensibles o
         de salud. Para más detalle, consulta nuestra{" "}
-        <Link to="/privacidad" className="text-primary hover:underline">
+        <Link to="/privacidad" className="text-primary-ink hover:underline">
           Política de Privacidad
         </Link>
         .

@@ -153,7 +153,7 @@ const DemoSplitView = () => {
     <section ref={sectionRef} className="overflow-hidden bg-secondary py-16 lg:py-20">
       <div className="container-edalti">
         <div className="mx-auto max-w-3xl text-center">
-          <span className="text-sm font-semibold uppercase tracking-wider text-primary">Demo en vivo</span>
+          <span className="text-sm font-semibold uppercase tracking-wider text-primary-ink">Demo en vivo</span>
           <h2 className="mt-3 text-3xl font-bold leading-tight lg:text-4xl">
             La unión entre la conversación con tu cliente y la gestión de tu negocio.
           </h2>
@@ -200,7 +200,7 @@ const DemoSplitView = () => {
                       {message.text}
                       <span className="mt-1 flex items-center justify-end gap-1 text-[10px] text-muted-foreground">
                         {message.time}
-                        {isPatient && <Check className="h-3 w-3 text-primary" />}
+                        {isPatient && <Check className="h-3 w-3 text-primary-ink" />}
                       </span>
                     </div>
                   </div>
@@ -227,7 +227,7 @@ const DemoSplitView = () => {
               </span>
               <div className="flex items-start justify-between gap-3">
                 <div>
-                  <p className="text-sm font-bold text-primary">10:00 a. m. · NUEVA CITA</p>
+                  <p className="text-sm font-bold text-primary-ink">10:00 a. m. · NUEVA CITA</p>
                   <p className="mt-1 font-semibold text-foreground">Laura Gómez, Dermatología</p>
                   <p className="text-xs text-muted-foreground">Dr. Sebastián Duarte · Sede El Refugio · vie. 24 jul</p>
                 </div>
@@ -304,7 +304,7 @@ const DemoSplitView = () => {
               target="_blank"
               rel="noreferrer"
               onClick={() => trackEvent("demo_whatsapp_click", { location: "demo" })}
-              className="inline-flex items-center justify-center gap-2 rounded-xl border border-primary px-7 py-4 font-semibold text-primary transition-all hover:bg-primary/5"
+              className="inline-flex items-center justify-center gap-2 rounded-xl border border-primary px-7 py-4 font-semibold text-primary-ink transition-all hover:bg-primary/5"
             >
               <MessageCircle className="h-5 w-5" />
               Probar a Sofi en WhatsApp
