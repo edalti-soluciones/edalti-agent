@@ -4,6 +4,7 @@ import { Toaster as Sonner } from "@/components/ui/sonner";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import AnalyticsTracker from "@/components/site/AnalyticsTracker";
+import SeoManager from "@/components/site/SeoManager";
 import Index from "./pages/Index.tsx";
 import Inicio from "./pages/Inicio.tsx";
 import Precios from "./pages/Precios.tsx";
@@ -19,6 +20,7 @@ const App = () => (
       <Toaster />
       <Sonner />
       <BrowserRouter>
+        <SeoManager />
         <AnalyticsTracker />
         <Routes>
           <Route path="/" element={<Index />} />
