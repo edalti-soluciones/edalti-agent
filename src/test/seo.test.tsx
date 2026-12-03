@@ -18,9 +18,9 @@ describe("SEO por página", () => {
     renderAt("/precios");
     expect(document.title).toBe(PAGE_SEO["/precios"].title);
     expect(meta('meta[name="description"]')).toBe(PAGE_SEO["/precios"].description);
-    expect(meta('meta[property="og:url"]')).toBe("https://edalti.com/precios");
+    expect(meta('meta[property="og:url"]')).toBe("https://www.edalti.com/precios");
     expect(document.head.querySelector('link[rel="canonical"]')?.getAttribute("href")).toBe(
-      "https://edalti.com/precios"
+      "https://www.edalti.com/precios"
     );
     expect(meta('meta[name="robots"]')).toBe("index, follow");
   });
