@@ -1,6 +1,6 @@
 # Política de Privacidad
 
-**Última actualización: julio de 2026**
+**Última actualización: diciembre de 2026**
 
 En Edalti Solutions nos comprometemos a proteger la privacidad de quienes interactúan con nuestros servicios. Esta política describe qué información recopilamos, cómo la usamos y qué derechos tienes sobre ella, en cumplimiento de la Ley 1581 de 2012 y sus decretos reglamentarios (régimen de protección de datos personales de Colombia).
 
@@ -86,7 +86,15 @@ Adoptamos medidas técnicas y organizativas razonables para proteger los datos f
 
 ## 11\. Cookies
 
-Este sitio puede utilizar cookies técnicas necesarias para su funcionamiento. No utilizamos cookies de seguimiento publicitario de terceros.
+Este sitio utiliza las siguientes categorías de cookies y tecnologías similares:
+
+* **Técnicas (necesarias):** permiten que el sitio funcione y recuerdan tu elección sobre cookies (se guarda en el almacenamiento local de tu navegador). No requieren consentimiento.
+* **Funcionales del chat de soporte (Chatwoot, servicio alojado por Edalti en chat.edalti.com):** guardan un identificador de tu conversación para que no se pierda al navegar entre páginas. Solo sirven para prestarte la atención que solicitas por el chat.
+* **Analíticas (Google Analytics 4, de Google LLC):** cookies como `_ga` y `_ga_*`, con una duración de hasta 2 años, que nos ayudan a entender cómo se usa el sitio (páginas visitadas, clics en botones). **Solo se instalan si las aceptas** en el aviso de cookies. Google puede tratar esta información fuera de Colombia, de acuerdo con su propia política de privacidad.
+
+No utilizamos cookies publicitarias ni de seguimiento con fines de publicidad.
+
+La primera vez que visitas el sitio te mostramos un aviso para que aceptes o rechaces las cookies analíticas. Si las rechazas, el sitio funciona igual. Puedes cambiar tu elección en cualquier momento desde el enlace **Configurar cookies** del pie de página, y también puedes borrar o bloquear las cookies desde la configuración de tu navegador.
 
 ## 12\. Cambios en esta política
 
