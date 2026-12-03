@@ -67,7 +67,7 @@ const features = [
   {
     icon: Users,
     title: "AI + humano: lo mejor de los dos mundos",
-    desc: "9 de cada 10 citas se gestionan solas, sin intervención humana. Cuando el paciente lo necesita, el agente transfiere la conversación a tu equipo con todo el contexto ya visible, el humano continúa donde el AI paró, sin que el paciente tenga que repetir nada.",
+    desc: "9 de cada 10 citas se gestionan solas, sin intervención humana. Cuando el paciente lo necesita, el agente transfiere la conversación a tu equipo con todo el contexto ya visible: el humano continúa donde el AI paró, sin que el paciente tenga que repetir nada.",
   },
   {
     icon: ShieldCheck,
@@ -173,7 +173,7 @@ const faqs: Faq[] = [
   },
   {
     q: "¿Cuánto tiempo toma implementarlo?",
-    a: "48 horas hábiles desde que confirmamos los detalles de tu negocio. Incluye configuración completa, entrenamiento del agente y pruebas, nosotros nos encargamos de todo.",
+    a: "48 horas hábiles desde que confirmamos los detalles de tu negocio. Incluye configuración completa, entrenamiento del agente y pruebas. Nosotros nos encargamos de todo.",
   },
   {
     q: "¿Necesito conocimientos técnicos?",
@@ -219,7 +219,7 @@ const Inicio = () => {
           {/* Bloque inferior: descripción, CTAs, franja y métricas */}
           <div className="animate-fade-up mt-10 md:mt-4 md:col-start-1 md:row-start-2">
             <p className="text-lg text-body leading-relaxed max-w-xl">
-              Diseñado para clínicas, laboratorios, consultorios y centros de bienestar. Sin conocimientos técnicos, nosotros lo configuramos todo en 48 horas.
+              Diseñado para clínicas, laboratorios, consultorios y centros de bienestar. Sin conocimientos técnicos: nosotros lo configuramos todo en 48 horas.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row gap-3">
               <a
