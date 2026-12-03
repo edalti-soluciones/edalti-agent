@@ -20,7 +20,7 @@ const BeforeAfter = () => {
     <section className="py-20 lg:py-28">
       <div className="container-edalti">
         <div className="max-w-2xl mx-auto text-center">
-          <span className="text-sm font-semibold text-primary uppercase tracking-wider">El cambio</span>
+          <span className="text-sm font-semibold text-primary-ink uppercase tracking-wider">El cambio</span>
           <h2 className="mt-3 text-3xl lg:text-4xl font-bold leading-tight">
             No es teoría. Es lo que cambia en tu operación.
           </h2>
@@ -45,10 +45,10 @@ const BeforeAfter = () => {
                 </div>
                 {/* Después (con Edalti) — columna destacada */}
                 <div className="px-5 py-4 bg-primary/5 ring-1 ring-inset ring-primary/15">
-                  <div className="text-[11px] font-bold uppercase tracking-wider text-primary">
+                  <div className="text-[11px] font-bold uppercase tracking-wider text-primary-ink">
                     Después (con Edalti)
                   </div>
-                  <div className="mt-1.5 flex items-start gap-2 font-bold text-primary">
+                  <div className="mt-1.5 flex items-start gap-2 font-bold text-primary-ink">
                     <Check className="mt-0.5 h-4 w-4 shrink-0" />
                     {row.after}
                   </div>

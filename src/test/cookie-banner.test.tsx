@@ -17,12 +17,13 @@ const renderBanner = () =>
   );
 
 describe("CookieBanner", () => {
-  let gtag: ReturnType<typeof vi.fn>;
+  type GtagFn = (...args: unknown[]) => void;
+  let gtag: ReturnType<typeof vi.fn<GtagFn>>;
 
   beforeEach(() => {
     window.localStorage.clear();
     document.body.className = "";
-    gtag = vi.fn();
+    gtag = vi.fn<GtagFn>();
     window.gtag = gtag;
   });
 

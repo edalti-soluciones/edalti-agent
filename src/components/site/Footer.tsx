@@ -29,7 +29,7 @@ const Footer = () => {
         </div>
 
         <div>
-          <h4 className="text-sm font-semibold mb-4 text-background">Producto</h4>
+          <h2 className="text-sm font-semibold mb-4 text-background">Producto</h2>
           <ul className="space-y-3 text-sm text-background/70">
             <li><Link to="/inicio" className="hover:text-accent transition-colors">Agente IA</Link></li>
             <li><Link to="/precios" className="hover:text-accent transition-colors">Precios</Link></li>
@@ -39,7 +39,7 @@ const Footer = () => {
         </div>
 
         <div>
-          <h4 className="text-sm font-semibold mb-4 text-background">Empresa</h4>
+          <h2 className="text-sm font-semibold mb-4 text-background">Empresa</h2>
           <ul className="space-y-3 text-sm text-background/70">
             <li>
               <a

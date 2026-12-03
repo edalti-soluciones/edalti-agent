@@ -40,7 +40,7 @@ const Navbar = () => {
             <span className="text-primary-foreground font-bold text-lg">e</span>
           </div>
           <span className="font-bold text-lg tracking-tight">
-            Edalti<span className="text-primary">.</span>
+            Edalti<span className="text-primary-ink">.</span>
           </span>
         </Link>
 
@@ -51,8 +51,8 @@ const Navbar = () => {
                 key={l.to}
                 to={l.to}
                 className={({ isActive }) =>
-                  `text-sm font-medium transition-colors hover:text-primary ${
-                    isActive ? "text-primary" : "text-foreground"
+                  `text-sm font-medium transition-colors hover:text-primary-ink ${
+                    isActive ? "text-primary-ink" : "text-foreground"
                   }`
                 }
               >
@@ -62,7 +62,7 @@ const Navbar = () => {
               <a
                 key={l.href}
                 href={l.href}
-                className="text-sm font-medium text-foreground transition-colors hover:text-primary"
+                className="text-sm font-medium text-foreground transition-colors hover:text-primary-ink"
               >
                 {l.label}
               </a>
@@ -75,7 +75,7 @@ const Navbar = () => {
             href="https://agenda.edalti.com/login"
             target="_blank"
             rel="noreferrer"
-            className="text-sm font-medium text-foreground hover:text-primary transition-colors"
+            className="text-sm font-medium text-foreground hover:text-primary-ink transition-colors"
           >
             Ingresar
           </a>
@@ -112,7 +112,7 @@ const Navbar = () => {
                   onClick={() => setOpen(false)}
                   className={({ isActive }) =>
                     `py-3 px-3 rounded-lg text-base font-medium transition-colors ${
-                      isActive ? "bg-secondary text-primary" : "text-foreground hover:bg-secondary"
+                      isActive ? "bg-secondary text-primary-ink" : "text-foreground hover:bg-secondary"
                     }`
                   }
                 >
