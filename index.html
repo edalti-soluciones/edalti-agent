@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Edalti Solutions — Agente IA de agendamiento por WhatsApp 24/7</title>
+    <title>Edalti Solutions | Agente IA de agendamiento por WhatsApp 24/7</title>
     <meta name="description" content="Automatiza recepción, agendamiento y recordatorios de citas por WhatsApp con IA. Para PyMEs en Colombia. Implementación en 2 días.">
     <meta name="author" content="Edalti Solutions" />
     <link rel="canonical" href="/" />
@@ -16,8 +16,8 @@
     <meta name="twitter:card" content="summary_large_image" />
     
     
-    <meta property="og:title" content="Edalti Solutions — Agente IA de agendamiento por WhatsApp 24/7">
-  <meta name="twitter:title" content="Edalti Solutions — Agente IA de agendamiento por WhatsApp 24/7">
+    <meta property="og:title" content="Edalti Solutions | Agente IA de agendamiento por WhatsApp 24/7">
+  <meta name="twitter:title" content="Edalti Solutions | Agente IA de agendamiento por WhatsApp 24/7">
   <meta property="og:description" content="Automatiza recepción, agendamiento y recordatorios de citas por WhatsApp con IA. Para PyMEs en Colombia. Implementación en 2 días.">
   <meta name="twitter:description" content="Automatiza recepción, agendamiento y recordatorios de citas por WhatsApp con IA. Para PyMEs en Colombia. Implementación en 2 días.">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -32,6 +32,21 @@
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag() { dataLayer.push(arguments); }
+    // Consent Mode v2: todo denegado hasta que el visitante acepte en el banner.
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      wait_for_update: 500
+    });
+    // Si ya aceptó en una visita anterior, se aplica antes del primer evento.
+    try {
+      var c = JSON.parse(localStorage.getItem('edalti_cookie_consent') || 'null');
+      if (c && c.version === 1 && c.choice === 'accepted') {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+      }
+    } catch (e) {}
     gtag('js', new Date());
     gtag('config', 'G-HH6HM9DZFB', { send_page_view: false });
   </script>
@@ -46,6 +61,11 @@
       }
       .woot-widget-holder {
         bottom: 156px !important;
+      }
+      /* Mientras el banner de cookies está abierto, la burbuja se oculta para no taparlo */
+      body.cookie-banner-open .woot-widget-bubble,
+      body.cookie-banner-open .woot--bubble-holder {
+        display: none !important;
       }
     }
   </style>

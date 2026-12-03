@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { Mail, MapPin } from "lucide-react";
 import { trackEvent } from "@/lib/analytics";
+import { openCookieSettings } from "@/lib/consent";
 
 const Footer = () => {
   return (
@@ -60,6 +61,9 @@ const Footer = () => {
           <div className="flex gap-5">
             <Link to="/terminos" className="hover:text-accent transition-colors">Términos</Link>
             <Link to="/privacidad" className="hover:text-accent transition-colors">Privacidad</Link>
+            <button type="button" onClick={openCookieSettings} className="hover:text-accent transition-colors">
+              Configurar cookies
+            </button>
           </div>
         </div>
       </div>
